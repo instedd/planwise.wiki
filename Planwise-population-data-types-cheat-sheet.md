@@ -25,4 +25,5 @@ Population is distributed uniformly within the unit area
 This type of models are used when there’s no complete enumeration for the region or the information is not reliable. it uses the available information as sample. Then a model extrapolates that sample data to the complete region, taking into consideration settlement information and geospatial covariates.
 References:
 https://www.worldpop.org/methods/populations/
+
 https://youtu.be/A1AvguSj41Q?t=1217
